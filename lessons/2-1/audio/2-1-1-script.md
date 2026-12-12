@@ -1,31 +1,29 @@
-# 2.1.1 TechBox: a day at the warehouse — script for Google AI Studio (Gemini speech)
+# 2.1.1 Parcelly: Black Friday and the New Year rush — script for Google AI Studio (Gemini speech)
 
-**Style instructions:** Two speakers, a short podcast interview for A2 learners of English. Speak slowly and clearly, friendly and natural, with short pauses between sentences. Modern, 2026.
-**Voices:** Interviewer — Speaker 1 (male, warm, British or neutral accent). Olha — Speaker 2 (female, Ukrainian, light accent, confident).
+**Style instructions:** Two speakers, a short podcast interview for A2 learners of English. Speak slowly and clearly, friendly and natural, with short pauses between sentences. December 2026, a busy and cheerful mood.
+**Voices:** Interviewer — Speaker 1 (male, warm, neutral accent). Olha — Speaker 2 (female, Ukrainian, light accent, energetic).
 
-Interviewer: Hello and welcome. Today I'm at the TechBox warehouse in Kyiv. I'm with Olha Kravets. Olha, what do you do?
-Olha: Hi! I'm the Warehouse Manager here at TechBox.
-Interviewer: And what does TechBox do?
-Olha: We sell and deliver equipment to IT companies — laptops, monitors, headphones, cables… everything for an office.
-Interviewer: How many companies do you work with?
-Olha: Around two hundred IT companies. We have warehouses in Kyiv and in Lviv.
-Interviewer: It's a big warehouse! How many people work here?
-Olha: Sixty people work at the warehouse. And we have twelve drivers.
-Interviewer: How many products do you sell?
-Olha: Three thousand different products. And we send over five hundred orders a week.
-Interviewer: What's your top product?
-Olha: Laptops, of course. We sell a lot of laptops. We don't sell many desktop computers now — people want laptops.
-Interviewer: And who delivers the orders?
-Olha: We like to work with local couriers. They're fast, and they know the city.
-Interviewer: How many suppliers do you have?
-Olha: About fifteen suppliers. I speak to our suppliers on the phone every morning.
-Interviewer: How much equipment do you get every week?
-Olha: A lot! Every Monday we get four hundred new laptops and a hundred and fifty monitors.
+Interviewer: Hello and welcome. It's December, and today I'm at the Parcelly sorting centre in Kyiv. I'm with Olha Kravets. Olha, what do you do?
+Olha: Hi! I'm the Operations Manager here at Parcelly.
+Interviewer: And what does Parcelly do?
+Olha: We deliver parcels from online shops — to your home, to your office or to a parcel locker.
+Interviewer: How many shops do you work with?
+Olha: Around two thousand online shops. We have sorting centres in Kyiv and in Lviv.
+Interviewer: It's very busy here! How many people work at the centre?
+Olha: In December, six hundred people work here. We hire a lot of new people before New Year.
+Interviewer: How many parcels do you deliver?
+Olha: On a normal December day, forty thousand parcels. And we have over three thousand parcel lockers.
+Interviewer: How many parcels does a courier deliver?
+Olha: About a hundred and twenty parcels a day. We like to work with local couriers — they know the city.
+Interviewer: What do people order in December?
+Olha: Gifts, of course! The most popular parcels are gifts — clothes, phones, toys, chocolate…
+Interviewer: And Black Friday?
+Olha: Black Friday is crazy! We get eighty thousand parcels, and five thousand messages in the app chat.
 Interviewer: When do new orders arrive?
-Olha: Most new orders arrive in the evening. Companies plan their week, and in the morning we prepare everything.
-Interviewer: And who buys the most laptops?
-Olha: Start-ups! Most new laptops go to start-ups — they hire a lot of new people.
-Interviewer: Olha, thank you very much.
-Olha: Thank you!
+Olha: Most new orders arrive in the evening. I speak to the online shops on the phone every morning.
+Interviewer: Home delivery or parcel lockers — what do people choose?
+Olha: Most people choose parcel lockers. They're fast and you don't need to wait at home.
+Interviewer: Olha, thank you very much — and happy New Year!
+Olha: Thank you! Happy New Year!
 
-**After generating:** download the file and name it `2-1-1.mp3`, then send it to Claude — it goes into `lessons/2-1/audio/` on the A2 template and Maryna's site.
+**After generating:** download the file, name it `2-1-1.mp3` and send it to Claude.
