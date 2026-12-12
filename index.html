@@ -76,9 +76,9 @@ const ASSIGNED=null;
 const SHOW_ALL=false;  // student page: show the whole level, open only assigned lessons           // e.g. {"1.1":"all","1.2":"all"} — null = show all
 const PROGRESS={};const COMMENTS={};
 const VARIANTS={"1.1": ["all"], "1.2": ["all"], "1.3": ["all"], "1.4": ["all"], "1.5": ["all"], "7.2": ["all"], "7.3": ["all"], "7.4": ["all"], "7.5": ["all"], "8.1": ["all"]};
-const PAGES={"1.1": ["lesson", "hw"], "1.2": ["lesson", "hw"], "1.3": ["lesson", "hw", "extra", "review"], "1.4": ["lesson", "extra"], "1.5": ["lesson"], "7.2": ["lesson", "hw", "extra", "games"], "7.3": ["lesson", "hw", "extra", "games"], "7.4": ["lesson", "hw", "extra", "present"], "7.5": ["lesson", "present", "test"], "8.1": ["lesson", "finish", "hw", "drill", "extra", "games"]};  // pages ready per lesson in the template; missing → all three  // which track versions exist; missing → "all"             // filled from Supabase: {"1.1":"done","1.2":"progress"}
+const PAGES={"1.1": ["lesson", "hw"], "1.2": ["lesson", "hw"], "1.3": ["lesson", "hw", "extra", "review"], "1.4": ["lesson", "extra"], "1.5": ["lesson", "urev", "test"], "7.2": ["lesson", "hw", "extra", "games"], "7.3": ["lesson", "hw", "extra", "games"], "7.4": ["lesson", "hw", "extra", "present"], "7.5": ["lesson", "present", "test"], "8.1": ["lesson", "finish", "hw", "drill", "extra", "games"]};  // pages ready per lesson in the template; missing → all three  // which track versions exist; missing → "all"             // filled from Supabase: {"1.1":"done","1.2":"progress"}
 let track=(STUDENT&&STUDENT.track)||"all";
-const path=(n,t,f)=>`lessons/${n.replace(".","-").toLowerCase()}/${t}/${f}.html?v=202612111313`;
+const path=(n,t,f)=>`lessons/${n.replace(".","-").toLowerCase()}/${t}/${f}.html?v=202612121225`;
 function render(){
  const box=document.getElementById("units");box.innerHTML="";let tot=0,done=0;
  DATA.units.forEach(([u,title,ls])=>{
@@ -88,7 +88,7 @@ function render(){
    tot++;const pr=PROGRESS[n]||"none";if(pr==="done"){done++;ud++}
    const A=ASSIGNED&&ASSIGNED[n];let tr=A?(A.track||A):track;const PG=(A&&A.pages)||PAGES[n]||["lesson","hw","extra"];if(!(VARIANTS[n]||["all"]).includes(tr))tr="all";const ready=st==="ready";
    const ws=n.startsWith("W")||t.startsWith("Business workshop");
-   const NM={flip:"🏠 Before class",lesson:"Lesson",hw:"Homework",words:"🎬 Video words",clean:"🧹 Clean your English",extra:"Extra",games:"Speaking & Games",present:"🎤 Presentation kit",speak:"💼 Speaking: business situations",drill:"Vocabulary drill",review:"📐 Grammar review",test:"📝 Unit test",finish:"🏠 Finish at home"};
+   const NM={flip:"🏠 Before class",lesson:"Lesson",hw:"Homework",words:"🎬 Video words",clean:"🧹 Clean your English",extra:"Extra",games:"Speaking & Games",present:"🎤 Presentation kit",speak:"💼 Speaking: business situations",drill:"Vocabulary drill",review:"📐 Grammar review",urev:"🔁 Unit review",test:"📝 Unit test",finish:"🏠 Finish at home"};
    const L3=(t2,lab)=>`<div class="links">${lab?`<span class="vl">${lab}</span>`:""}${PG.map(p=>`<a href="${path(n,t2,p)}">${NM[p]}</a>`).join("")}</div>`;
    const open=ready&&(!ASSIGNED||A);
    const links=open?(cl?L3(tr,"Updated")+L3(tr+"-classic","Classic"):L3(tr,""))+`
